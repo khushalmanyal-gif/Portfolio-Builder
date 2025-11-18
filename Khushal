@@ -1,0 +1,7 @@
+cd C:\Users\khush\OneDrive\Desktop\Latest
+git init                     # if not already a repo
+git branch -M main
+git remote add origin https://github.com/<your-username>/portfolio-studio.git
+git add index.html README.md assets/*   # add whatever files you want hosted
+git commit -m "Initial publish"
+git push -u origin main
